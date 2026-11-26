@@ -1,2 +1,2 @@
 import {defineConfig,devices} from "@playwright/test";
-export default defineConfig({testDir:"./tests",use:{baseURL:"http://127.0.0.1:3000"},webServer:{command:"npm run dev -- --hostname 127.0.0.1",url:"http://127.0.0.1:3000",reuseExistingServer:true},projects:[{name:"desktop",use:{...devices["Desktop Chrome"]}},{name:"mobile",use:{...devices["iPhone 13"],browserName:"chromium"}}]});
+export default defineConfig({testDir:"./tests",use:{baseURL:"http://127.0.0.1:3000"},webServer:{command:"GITHUB_ACTIONS= npm run dev -- --hostname 127.0.0.1",url:"http://127.0.0.1:3000",reuseExistingServer:true},projects:[{name:"desktop",use:{...devices["Desktop Chrome"]}},{name:"mobile",use:{...devices["iPhone 13"],browserName:"chromium"}}]});
