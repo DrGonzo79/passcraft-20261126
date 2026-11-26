@@ -1,0 +1,10 @@
+{
+  "brand":"Juniper Tacos",
+  "locations":6,
+  "baseline":{"eligibleCovers":620,"averageCheck":18.5,"foodCostPct":29,"grossMarginPct":71},
+  "offers":[
+    {"id":"tuesday","name":"Tuesday Taco Pass","price":49,"cap":180,"visits":4,"redemptionPct":68,"incrementalPct":42},
+    {"id":"lunch","name":"Lunch Loop","price":79,"cap":120,"visits":6,"redemptionPct":61,"incrementalPct":48},
+    {"id":"family","name":"Family Night Pass","price":119,"cap":80,"visits":4,"redemptionPct":72,"incrementalPct":35}
+  ]
+}
